@@ -1,0 +1,209 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #ffffff;
+}
+
+body {
+  margin: 0;
+  color: #111827;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.35;
+}
+
+.toolbar {
+  padding: 14px;
+  text-align: center;
+}
+
+.print-button {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 4px;
+  color: #ffffff;
+  background: #111827;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.resume {
+  width: min(100% - 32px, 850px);
+  margin: 0 auto 24px;
+  padding: 28px 34px;
+  background: #ffffff;
+}
+
+.resume-header {
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 25pt;
+  line-height: 1.1;
+}
+
+.target-title {
+  margin: 4px 0 8px;
+  font-size: 13pt;
+  font-weight: 700;
+}
+
+.contact-line {
+  margin: 0;
+  font-size: 9pt;
+  white-space: nowrap;
+}
+
+.contact-line span {
+  padding: 0 4px;
+}
+
+a {
+  color: inherit;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
+section {
+  margin-top: 10px;
+}
+
+h2 {
+  margin: 0 0 4px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid #111827;
+  font-size: 11pt;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+section > p {
+  margin: 0;
+}
+
+.skills-list,
+.project-list,
+.education-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills-list li {
+  margin: 2px 0;
+}
+
+.project-list li {
+  margin-top: 5px;
+  break-inside: avoid;
+}
+
+.project-list h3 {
+  display: inline;
+  margin: 0;
+  font-size: 10.5pt;
+}
+
+.project-list p {
+  margin: 1px 0 0;
+}
+
+.education-list li {
+  margin-top: 3px;
+  break-inside: avoid;
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    background: #ffffff;
+  }
+
+  body {
+    font-size: 8.5pt;
+    line-height: 1.22;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .toolbar {
+    display: none;
+  }
+
+  .resume {
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    padding: 9mm 12mm;
+  }
+
+  .resume-header {
+    margin-bottom: 6px;
+  }
+
+  h1 {
+    font-size: 20pt;
+  }
+
+  .target-title {
+    margin: 2px 0 4px;
+    font-size: 11pt;
+  }
+
+  .contact-line {
+    font-size: 7.3pt;
+  }
+
+  .contact-line span {
+    padding: 0 2px;
+  }
+
+  section {
+    margin-top: 6px;
+  }
+
+  h2 {
+    margin-bottom: 2px;
+    padding-bottom: 1px;
+    font-size: 9pt;
+  }
+
+  .skills-list li {
+    margin: 1px 0;
+  }
+
+  .project-list li {
+    margin-top: 3px;
+  }
+
+  .project-list h3 {
+    font-size: 8.5pt;
+  }
+
+  .project-list p {
+    margin-top: 0;
+  }
+
+  .education-list li {
+    margin-top: 2px;
+  }
+
+  a {
+    text-decoration: none;
+  }
+}
